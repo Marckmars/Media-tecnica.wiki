@@ -1,2 +1,3 @@
  ## Easy restaurant 
-integrantes 
+Mateo Estrada Serna 
+Marcos  
