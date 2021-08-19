@@ -1,6 +1,7 @@
- ## Easy restaurant 
+ ## Easy restaurant
+ 
 Mateo Estrada Serna 
 
-Marcos  
+Marcos Alonso Morales
 
-jarod
+jarod Andres Restrepo
