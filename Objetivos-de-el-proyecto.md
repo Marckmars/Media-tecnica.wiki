@@ -7,3 +7,6 @@
 -Alcanzar reconocimiento
 
 -Llegar a muchos usuarios
+Diseñar,
+Investigar ,
+Implementar 
